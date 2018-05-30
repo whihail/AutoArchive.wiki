@@ -4,7 +4,7 @@ Jenkins 提供了两种方式的配置来实现邮件通知功能。
 
 #### 使用Jenkins内置默认的邮件通知配置测试有效性
 1、点击 +系统管理+->+系统设置+，找到 Jenkins Locaction 项填入 Jenkins URL 和系统管理员邮件地址，系统管理员邮件地址一定要配置，否则发不了邮件通知。因为邮件通知都是由系统管理员的邮箱发出来的。
-![](/images/attach-17.png)
+![](./images/attach-17.png)
 
 2、找到邮件通知项，填入 SMTP 服务器信息及用户名、密码等认证信息，选中通过发送测试邮件测试配置，点击 Testconfiguration 按钮，如果如图所示，则表示配置成功。
 ![](/images/attach-18.png)
