@@ -1,10 +1,3 @@
----
-layout: post
-title:  "客户端Jenkins自动构建指南"
-date:   2018-04-11 16:23:36
-categories: 自动构建
----
-
 #### 本文将教会你：
 - 1、Mac 环境下 Jenkins 的安装配置。
 - 2、iOS 自动构建企业包，AppStore 包，安卓项目的自动化构建。

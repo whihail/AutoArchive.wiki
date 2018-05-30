@@ -1,10 +1,3 @@
----
-layout: post
-title:  "客户端Jenkins自动构建指南之应用构建"
-date:   2018-05-16 22:45:14
-categories: 自动构建
----
-
 #### iOS应用构建
 
 +xcodebuild+是苹果提供打包项目或工程的命令，了解该命令最好的方式就是使用+man xcodebuild+查看其 man page，以下是关于使用部分的描述。
