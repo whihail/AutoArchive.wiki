@@ -148,4 +148,4 @@ OS:           Mac OS X 10.13.4 x86_64
 在 Android 应用的构建中，需要使用到一个名叫 [Gradle plugin](https://wiki.jenkins.io/display/JENKINS/Gradle+Plugin) 的 Jenkins 插件，以下配置由此插件提供，在构建配置项点击+增加构建步骤+，选择+Invoke Gradle script+，勾选+Invoke Gredle+。
 Gradle Version ：选择（Default）
 Tasks ：填写 Android 中需要构建的 Task。
-![](/images/attach-28.png)
+![](./images/attach-28.png)

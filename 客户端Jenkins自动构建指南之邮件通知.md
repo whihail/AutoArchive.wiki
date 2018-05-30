@@ -7,10 +7,10 @@ Jenkins 提供了两种方式的配置来实现邮件通知功能。
 ![](./images/attach-17.png)
 
 2、找到邮件通知项，填入 SMTP 服务器信息及用户名、密码等认证信息，选中通过发送测试邮件测试配置，点击 Testconfiguration 按钮，如果如图所示，则表示配置成功。
-![](/images/attach-18.png)
+![](./images/attach-18.png)
 
 3、这时在邮件中应该能看到刚刚我们发送的测试邮件啦，至此，内置邮件配置的作用已完成。
-![](/images/attach-19.png)
+![](./images/attach-19.png)
 
 #### 使用Email Extension Plugin插件配置邮件通知
 
@@ -21,8 +21,8 @@ Default Content Type：默认内容类型，选择 HTML(text/html)
 Default Subject ：默认邮件主题
 Default Content : 默认内容，此处我填写的是一段 HTML 文本
 Default Triggers ：选择 Failure(Any) 和 Success
-![](/images/attach-20.png)
-![](/images/attach-21.png)
+![](./images/attach-20.png)
+![](./images/attach-21.png)
 
 邮件默认内容如下：
 ```
@@ -76,24 +76,24 @@ style="font-size: 11pt; font-family: Tahoma, Arial, Helvetica, sans-serif">
 
 **项目配置**
 进入到具体的项目配置界面点击“配置”，在配置界面点击“增加构建后操作步骤”，选择“Editable Email Notification”，在设置中保存默认就可以啦。
-![](/images/attach-22.png)
+![](./images/attach-22.png)
 
 可以在“Advanced Settings”中针对项目进行个性化设置。
-![](/images/attach-23.png)
+![](./images/attach-23.png)
 
 当项目构建失败触发邮件通知时的设置
-![](/images/attach-24.png)
+![](./images/attach-24.png)
 
 当项目构建成功触发邮件通知时的设置
-![](/images/attach-25.png)
+![](./images/attach-25.png)
 
 构建成功后，收到邮件通知
-![](/images/attach-26.png)
+![](./images/attach-26.png)
 
 **构建布置之间进行传值**
 如果稍微仔细就会发现，收到的邮件通知中包含了一些非环境变量的内容，比如说APP版本、当前版本、全部版本、FTP地址、二维码等信息。关于这个功能，我们使用到了一个插件（[Environment Injector Plugin](https://wiki.jenkins.io/display/JENKINS/EnvInject+Plugin)），此插件可以通过读取文件中的变量，将其变为系统环境变量，方便我们之后的使用。
 进入到项目配置界面点击“配置”，在配置界面点击“增加构建步骤”，选择“Inject environment variables”，在 Properties File Path 中填写文件路径，最好写完整路径，经验告诉我相对路径有可能读取失败。
-![](/images/attach-27.png)
+![](./images/attach-27.png)
 
 上述文件是在构建过程中将变量值输出到文件中保存，代码如下：
 ```

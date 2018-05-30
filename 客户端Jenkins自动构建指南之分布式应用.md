@@ -9,7 +9,7 @@ Slave 的作用：负责干活的，也就是 do job 的。一个个的客户端
 
 #### 节点配置
 1、打开 Jenkins 的 web 页面，在+系统管理+->+管理节点+->+新建节点+，输入节点的名称，并且选中Permanent agent，点击 OK。
-![](/images/attach-12.png)
+![](./images/attach-12.png)
 
 2、节点创建成功后会自动跳转到配置页面
 名字：节点的名字
@@ -23,13 +23,13 @@ Environment variable 值：环境变量，Mac 可在终端中输入 echo $PATH �
 ``` Shell
 echo $PATH 
 ```
-![](/images/attach-14.png)
+![](./images/attach-14.png)
 
 3、在 Jenkins 的管理节点页面，刷新一下界面，发现 Salve 节点已经配置成功。
-![](/images/attach-13.png)
+![](./images/attach-13.png)
 
 4、关联 Job，进入 Job 的配置页面，勾选 Restrict where this project can be run，并且在 Label Expression 输入节点的标签名（一个标签有可能对应多台slave节点）,也可以输入 Slave 节点的名称。
-![](/images/attach-15.png)
+![](./images/attach-15.png)
 
 5、进行构建，查看控制台信息，可以看到运行的确实是奴隶节点的机器。
-![](/images/attach-16.png)
+![](./images/attach-16.png)
