@@ -157,7 +157,7 @@ You should reinstall the application.
 ```
 ln -s /Applications/Xcode.app/Contents/Applications/Application\ Loader.app/Contents/itms /usr/local/itms
 ```
-根据文档写一个 Shell 文件专门负责将应用上传至 AppStore，整个过程分为两步，验证和上传，以下是 HrtAppStoreUpload.sh**** 代码**：**
+根据文档写一个 Shell 文件专门负责将应用上传至 AppStore，整个过程分为两步，验证和上传，以下是 HrtAppStoreUpload.sh 代码。   
 ``` Shell
 function appStoreUpload() {  
 
